@@ -28,9 +28,10 @@ ontologies:
   title: The Anthropological Notation Ontology
   tracker: https://github.com/annosaxfdm/ols
   preferred_root_term:
-    - https://www.imise.uni-leipzig.de/ontologies/anno#Anatomical_location
-    - https://www.imise.uni-leipzig.de/ontologies/anno#Bone
-    - https://www.imise.uni-leipzig.de/ontologies/anno#Landmark
+    - https://annosaxfdm.de/ontology/SpatialAnatomicalEntity
+    - https://annosaxfdm.de/ontology/RelativeAnatomicalLocation
+    - https://annosaxfdm.de/ontology/Bone
+    - https://annosaxfdm.de/ontology/BonePart
 
 ontologies_deactivated:
 - activity_status: active
