@@ -33,7 +33,27 @@ ontologies:
     - https://annosaxfdm.de/ontology/Bone
     - https://annosaxfdm.de/ontology/BonePart
 
-ontologies_deactivated:
+- activity_status: active
+  description: The General Formal Ontology (GFO) is an upper ontology integrating processes and objects.
+  homepage: https://www.onto-med.de/ontologies/gfo
+  id: gfo
+  layout: ontology_detail
+  ontology_purl: https://www.onto-med.de/ontologies/gfo.owl
+  products:
+    - {id: gfo.owl, ontology_purl: 'https://www.onto-med.de/ontologies/gfo.owl'}
+  title: General Formal Ontology
+  tracker: https://github.com/Onto-Med/GFO/issues
+- activity_status: active
+  description: GFO-light is a simplified version of the General Formal Ontology (GFO) designed as a framework for the efficient development and foundation of domain and application ontologies.
+  homepage: https://github.com/Onto-Med/gfo-light
+  id: gfolight
+  layout: ontology_detail
+  ontology_purl: https://w3id.org/gfo-light
+  preferredPrefix: gfo-light
+  products:
+    - {id: gfo-light.owl, ontology_purl: 'https://w3id.org/gfo-light'}
+  title: General Formal Ontology Light
+  tracker: https://github.com/Onto-Med/gfo-light/issues
 - activity_status: active
   description: Health IT Ontology
   homepage: https://hitontology.eu
@@ -54,6 +74,8 @@ ontologies_deactivated:
     - {id: meta.ttl, ontology_purl: 'https://raw.githubusercontent.com/snikproject/ontology/master/meta.ttl'}
   title: SNIK
   tracker: https://github.com/snikproject/ontology
+
+ontologies_deactivated:
 - activity_status: active
   description: The VIVO ontology represents researchers in the context of their experience, outputs, interests, accomplishments, and associated institutions.
   homepage: https://bioportal.bioontology.org/ontologies/VIVO
